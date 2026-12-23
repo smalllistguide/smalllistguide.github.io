@@ -235,3 +235,4 @@ h1,h2,h3{font-family:var(--sans);letter-spacing:-.022em;line-height:1.15;margin:
 .related-inline h2{font-size:1.05rem;margin:0 0 .6rem}
 .related-inline ul{margin:0;padding-left:1.1rem}
 .related-inline li{margin:.35rem 0}
+@media (max-width:760px){.prose table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:14.5px}.prose th,.prose td{min-width:110px}}
