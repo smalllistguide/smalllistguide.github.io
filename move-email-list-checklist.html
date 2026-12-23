@@ -3,27 +3,55 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>A checklist for moving an email list to a new platform | Small List Guide</title>
 <meta name="description" content="The order of operations for switching platforms without losing consent records or landing in spam.">
+<meta name="author" content="Moghram Asiri">
 <link rel="canonical" href="https://smalllistguide.github.io/move-email-list-checklist">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14171c" media="(prefers-color-scheme: dark)">
+<meta property="og:site_name" content="Small List Guide">
 <meta property="og:title" content="A checklist for moving an email list to a new platform">
 <meta property="og:description" content="The order of operations for switching platforms without losing consent records or landing in spam.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://smalllistguide.github.io/move-email-list-checklist">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%232f6f5e%22/><path d=%22M7 11h18v11H7z M7 11l9 7 9-7%22 fill=%22none%22 stroke=%22white%22 stroke-width=%222%22/></svg>">
-<link rel="stylesheet" href="https://smalllistguide.github.io/style.css">
+<meta property="og:image" content="https://smalllistguide.github.io/og-move-email-list-checklist.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "A checklist for moving an email list to a new platform", "description": "The order of operations for switching platforms without losing consent records or landing in spam.", "datePublished": "2026-12-19", "dateModified": "2026-12-23", "author": {"@type": "Person", "name": "Moghram Asiri", "url": "https://smalllistguide.github.io/about"}, "publisher": {"@type": "Organization", "name": "Small List Guide", "url": "https://smalllistguide.github.io"}, "mainEntityOfPage": "https://smalllistguide.github.io/move-email-list-checklist", "image": "https://smalllistguide.github.io/og-move-email-list-checklist.png"}</script>
 </head>
 <body>
-<header class="site"><div class="wrap">
-<a class="brand" href="https://smalllistguide.github.io/">Small List <span>Guide</span></a>
-<nav><a href="https://smalllistguide.github.io/">Guides</a><a href="https://smalllistguide.github.io/about">About</a><a href="https://smalllistguide.github.io/disclosure">Disclosure</a><a href="https://smalllistguide.github.io/contact">Contact</a></nav>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="container head-row">
+<a class="brand" href="/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M8 11.5h16v10H8z" fill="none" stroke="var(--mark-ink)" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 12l7.5 5.5 7.5-5.5" fill="none" stroke="var(--mark-ink)" stroke-width="2" stroke-linejoin="round"/></svg><span>Small List <b>Guide</b></span></a>
+<nav class="nav" aria-label="Main">
+<a href="/guides">Guides</a>
+<a href="/start-here">Start here</a>
+<a href="/about">About</a>
+</nav>
 </div></header>
-<main><div class="wrap">
-<article><h1>A checklist for moving an email list to a new platform</h1><p class="meta">By Moghram Asiri &middot; 19 December 2026</p><p class="disclosure"><strong>Disclosure:</strong> this guide contains an affiliate link. If you buy through it, I may earn a commission at no extra cost to you. <a href="https://smalllistguide.github.io/disclosure">How this works</a>.</p><p>Moving an email list feels risky because most of the damage is invisible until later. Subscribers who unsubscribed get emailed again. Consent records disappear. The first send from the new platform lands in spam because nothing was set up to prove it is really you.</p>
+<main id="main">
+
+<div class="container article-wrap">
+<article class="article">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/guides">Guides</a><span>/</span>Migration</nav>
+<span class="tag">Migration</span>
+<h1>A checklist for moving an email list to a new platform</h1>
+<p class="lede">The order of operations for switching platforms without losing consent records or landing in spam.</p>
+<div class="byline"><span class="avatar" aria-hidden="true">MA</span><div><strong>Moghram Asiri</strong><span>19 December 2026 &middot; 3 min read</span></div></div>
+<aside class="disclosure"><strong>Disclosure.</strong> This guide contains an affiliate link. If you sign up through it, the site may earn a commission at no extra cost to you. It does not change what the guide says. <a href="/disclosure">How this works</a></aside>
+<details class="toc-mobile"><summary>On this page</summary><ol><li><a href="#before-you-export-anything">Before you export anything</a></li><li><a href="#export-the-right-files">Export the right files</a></li><li><a href="#set-up-the-new-platform-before-you-import">Set up the new platform before you import</a></li><li><a href="#import-in-the-right-order">Import in the right order</a></li><li><a href="#rebuild-what-does-not-move">Rebuild what does not move</a></li><li><a href="#warm-up-the-first-sends">Warm up the first sends</a></li><li><a href="#where-to-look-if-you-are-still-choosing">Where to look if you are still choosing</a></li><li><a href="#the-short-version">The short version</a></li></ol></details>
+<div class="prose"><p>Moving an email list feels risky because most of the damage is invisible until later. Subscribers who unsubscribed get emailed again. Consent records disappear. The first send from the new platform lands in spam because nothing was set up to prove it is really you.</p>
 <p>None of this needs special skills. It needs an order of operations. This checklist is that order. It is vendor-neutral and not based on hands-on testing of any product, so check each step against your own platforms' help pages.</p>
-<h2>Before you export anything</h2>
+<h2 id="before-you-export-anything">Before you export anything</h2>
 <p><strong>Freeze changes for a short window.</strong> Pick a day or two where you do not add new forms, tags or automations on the old platform. Every change during the move is something you have to copy twice.</p>
 <p><strong>Write down what you have.</strong> Make a plain list of:</p>
 <ul>
@@ -33,7 +61,7 @@
 <li>your sending domain and the address you send from</li>
 </ul>
 <p>Automations rarely transfer between platforms. Your written list is how you rebuild them.</p>
-<h2>Export the right files</h2>
+<h2 id="export-the-right-files">Export the right files</h2>
 <p>You need more than one file. Export:</p>
 <ol>
 <li><strong>Active subscribers</strong>, with the date and source of their consent if the platform stores it.</li>
@@ -42,36 +70,50 @@
 <li><strong>Tags and custom fields</strong>, either as columns in the main export or as separate files.</li>
 </ol>
 <p>Open every file before you go further. Check the row counts against what the old platform says. Check that dates and non-English names survived the export.</p>
-<h2>Set up the new platform before you import</h2>
+<h2 id="set-up-the-new-platform-before-you-import">Set up the new platform before you import</h2>
 <p><strong>Authenticate your sending domain first.</strong> Mailbox providers check three DNS records: SPF, DKIM and DMARC. The new platform will give you the exact records to add at your domain host. Add them, wait for the platform to confirm them, and only then send anything.</p>
 <p><strong>Send from your own domain.</strong> A free mailbox address is a weak sender identity, and it is not something you can take with you.</p>
 <p><strong>Rebuild forms and fields.</strong> Create the same custom fields with the same names, so your import columns map cleanly.</p>
-<h2>Import in the right order</h2>
+<h2 id="import-in-the-right-order">Import in the right order</h2>
 <ol>
 <li>Import the suppression files first: unsubscribed, bounced and complained contacts.</li>
 <li>Import active subscribers, mapping each column to the field you created.</li>
 <li>Apply tags.</li>
 <li>Spot-check ten real contacts by hand. Pick people with unusual names, several tags and old signup dates.</li>
 </ol>
-<h2>Rebuild what does not move</h2>
+<h2 id="rebuild-what-does-not-move">Rebuild what does not move</h2>
 <p>Recreate each automation from your written list. Turn each one on only after you send yourself a test of every email in it. Replace the old form code on your site with the new forms, and submit each form once with your own address to confirm it works.</p>
-<h2>Warm up the first sends</h2>
+<h2 id="warm-up-the-first-sends">Warm up the first sends</h2>
 <p>Do not send your biggest email to your whole list on day one from a new platform. Start with your most engaged subscribers, the ones who opened or clicked recently, and widen the audience over several sends. Watch bounces and spam complaints after each one.</p>
 <p>Keep the old account open, without sending from it, until you are sure nothing is missing. Then export one final copy of everything and close it.</p>
-<h2>Where to look if you are still choosing</h2>
+<h2 id="where-to-look-if-you-are-still-choosing">Where to look if you are still choosing</h2>
 <p>If you have not picked the new platform yet, these are starting points to check against the list above, not recommendations based on testing:</p>
 <ul>
-<li><a href="https://systeme.io/?sa=sa028922475424fccc21a6b49567823600f3e48cdf" rel="sponsored noopener">systeme.io</a> bundles email with funnels, courses and a store.</li>
-<li><a href="https://kit.com/" rel="noopener">Kit</a> describes itself as built for creators.</li>
-<li><a href="https://www.getresponse.com/" rel="noopener">GetResponse</a> focuses on email marketing and automation.</li>
+<li><a href="https://systeme.io/?sa=sa028922475424fccc21a6b49567823600f3e48cdf" rel="sponsored noopener" target="_blank">systeme.io</a> bundles email with funnels, courses and a store.</li>
+<li><a href="https://kit.com/" rel="noopener" target="_blank">Kit</a> describes itself as built for creators.</li>
+<li><a href="https://www.getresponse.com/" rel="noopener" target="_blank">GetResponse</a> focuses on email marketing and automation.</li>
 </ul>
 <p>Whichever you look at, confirm two things before you sign up: that you can export everything listed above, and that you can authenticate your own domain on the plan you intend to buy.</p>
-<h2>The short version</h2>
-<p>Write down what you have. Export subscribers, unsubscribes and bounces. Authenticate your domain. Import suppressions first. Rebuild automations from your notes. Start sending to your most engaged readers. Keep the old account until you are sure.</p><hr class="end"><p class="note">Found a mistake or something out of date? <a href="https://smalllistguide.github.io/contact">Tell me</a> and I will fix it.</p></article>
-</div></main>
-<footer class="site"><div class="wrap">
-<p>&copy; 2026 Small List Guide. Written by Moghram Asiri. Some links on this site are affiliate links; see the <a href="https://smalllistguide.github.io/disclosure">disclosure</a>.</p>
-<p><a href="https://smalllistguide.github.io/about">About</a><a href="https://smalllistguide.github.io/disclosure">Affiliate disclosure</a><a href="https://smalllistguide.github.io/privacy">Privacy</a><a href="https://smalllistguide.github.io/contact">Contact</a></p>
+<h2 id="the-short-version">The short version</h2>
+<p>Write down what you have. Export subscribers, unsubscribes and bounces. Authenticate your domain. Import suppressions first. Rebuild automations from your notes. Start sending to your most engaged readers. Keep the old account until you are sure.</p></div>
+<div class="author-box"><span class="avatar lg" aria-hidden="true">MA</span><div><strong>Written by Moghram Asiri</strong>
+<p>I write practical, vendor-neutral guides for people who run small newsletters. Spotted something wrong or out of date? <a href="/contact">Tell me</a> and I'll fix it.</p></div></div>
+</article>
+<aside class="toc" aria-label="On this page"><div class="toc-inner"><h2>On this page</h2><ol><li><a href="#before-you-export-anything">Before you export anything</a></li><li><a href="#export-the-right-files">Export the right files</a></li><li><a href="#set-up-the-new-platform-before-you-import">Set up the new platform before you import</a></li><li><a href="#import-in-the-right-order">Import in the right order</a></li><li><a href="#rebuild-what-does-not-move">Rebuild what does not move</a></li><li><a href="#warm-up-the-first-sends">Warm up the first sends</a></li><li><a href="#where-to-look-if-you-are-still-choosing">Where to look if you are still choosing</a></li><li><a href="#the-short-version">The short version</a></li></ol>
+<a class="back" href="#main">Back to top &uarr;</a></div></aside>
+</div>
+<section class="related"><div class="container"><h2 class="section-title">Keep reading</h2>
+<div class="grid two"><a class="card" href="/choose-email-platform"><span class="tag">Choosing a platform</span><h3>How to choose an email platform for a small newsletter</h3><p>A one-hour method to pick a platform: price the second year, check the exit, and confirm you can send as yourself.</p><span class="card-meta">4 min read <span aria-hidden="true">&rarr;</span></span></a><a class="card" href="/welcome-email-plan"><span class="tag">Automation</span><h3>Planning a three-email welcome sequence</h3><p>Three emails, three jobs: what each one is for, what to leave out, and how to judge it without vanity numbers.</p><span class="card-meta">3 min read <span aria-hidden="true">&rarr;</span></span></a></div></div></section>
+</main>
+<footer class="site-foot"><div class="container">
+<div class="foot-grid">
+<div class="foot-brand"><a class="brand" href="/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M8 11.5h16v10H8z" fill="none" stroke="var(--mark-ink)" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 12l7.5 5.5 7.5-5.5" fill="none" stroke="var(--mark-ink)" stroke-width="2" stroke-linejoin="round"/></svg><span>Small List <b>Guide</b></span></a>
+<p>Practical guides to email tools for small newsletters. Methods you can run yourself, with sources and dates, and every paid link disclosed.</p></div>
+<div><h2>Guides</h2><ul><li><a href="/choose-email-platform">How to choose an email platform for a small newsletter</a></li><li><a href="/welcome-email-plan">Planning a three-email welcome sequence</a></li><li><a href="/move-email-list-checklist">A checklist for moving an email list to a new platform</a></li><li><a href="/read-affiliate-terms">How to read an affiliate program&#x27;s terms, with five email tools compared</a></li></ul></div>
+<div><h2>Site</h2><ul><li><a href="/start-here">Start here</a></li><li><a href="/about">About</a></li>
+<li><a href="/disclosure">Affiliate disclosure</a></li><li><a href="/privacy">Privacy</a></li><li><a href="/contact">Contact</a></li></ul></div>
+</div>
+<p class="fine">&copy; 2026 Small List Guide. Written by Moghram Asiri. Some links are affiliate links: if you buy through one, the site may earn a commission at no extra cost to you. <a href="/disclosure">Details</a>.</p>
 </div></footer>
 </body>
 </html>
