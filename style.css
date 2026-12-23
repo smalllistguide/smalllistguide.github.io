@@ -230,3 +230,8 @@ h1,h2,h3{font-family:var(--sans);letter-spacing:-.022em;line-height:1.15;margin:
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media print{.site-head,.site-foot,.toc,.toc-mobile,.related,.skip{display:none}body{background:#fff;color:#000}.prose{font-size:12pt}}
+
+.related-inline{margin:2.5rem 0 0;padding:1.25rem 1.5rem;border:1px solid var(--line,#e3e6ea);border-radius:12px;background:var(--brand-soft)}
+.related-inline h2{font-size:1.05rem;margin:0 0 .6rem}
+.related-inline ul{margin:0;padding-left:1.1rem}
+.related-inline li{margin:.35rem 0}
