@@ -124,6 +124,8 @@ h1,h2,h3{font-family:var(--sans);letter-spacing:-.022em;line-height:1.15;margin:
 .avatar.lg{width:56px;height:56px;font-size:17px}
 .disclosure{background:var(--amber-soft);border:1px solid color-mix(in srgb,var(--amber) 30%,transparent);border-radius:12px;padding:14px 18px;font-size:15px;line-height:1.55;color:var(--ink-2);margin-bottom:32px}
 .disclosure strong{color:var(--amber)}
+.disclosure.neutral{background:var(--surface);border-color:var(--line)}
+.disclosure.neutral strong{color:var(--ink)}
 .toc{position:relative}
 .toc-inner{position:sticky;top:100px}
 .toc h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:14px;font-weight:600}
