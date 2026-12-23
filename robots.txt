@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://smalllistguide.github.io/sitemap.xml

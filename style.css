@@ -1,0 +1,30 @@
+:root{--ink:#1d2330;--soft:#566074;--line:#e3e6ec;--bg:#fbfaf7;--card:#fff;--accent:#2f6f5e;--accent-soft:#e7f1ed}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Georgia,"Iowan Old Style","Times New Roman",serif}
+a{color:var(--accent);text-underline-offset:3px}
+.wrap{max-width:720px;margin:0 auto;padding:0 22px}
+header.site{border-bottom:1px solid var(--line);background:var(--card)}
+header.site .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;padding-top:16px;padding-bottom:16px}
+.brand{font:700 20px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+.brand span{color:var(--accent)}
+nav a{font:500 15px system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--soft);text-decoration:none;margin-left:16px}
+nav a:first-child{margin-left:0}nav a:hover{color:var(--ink)}
+main{padding:44px 0 60px}
+h1,h2,h3{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.25;letter-spacing:-.015em}
+h1{font-size:34px;margin:0 0 12px}h2{font-size:23px;margin:40px 0 10px}h3{font-size:19px;margin:28px 0 8px}
+.lede{color:var(--soft);font-size:19px;margin:0 0 28px}
+.meta{font:14px system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--soft);margin-bottom:26px}
+.disclosure{background:var(--accent-soft);border-left:3px solid var(--accent);padding:12px 16px;font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;margin:0 0 30px;border-radius:0 6px 6px 0}
+.cards{display:grid;gap:16px;margin-top:8px}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px 22px;text-decoration:none;color:inherit;transition:border-color .15s}
+.card:hover{border-color:var(--accent)}
+.card h2{font-size:20px;margin:0 0 6px;color:var(--ink)}
+.card p{margin:0;color:var(--soft);font-size:16px;line-height:1.55}
+.hero{padding:6px 0 26px}
+.hero h1{font-size:38px}
+li{margin:4px 0}
+footer.site{border-top:1px solid var(--line);font:14px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--soft);padding:26px 0 40px}
+footer.site a{color:var(--soft);margin-right:14px}
+.end{border:0;border-top:1px solid var(--line);margin:40px 0 20px}
+.note{font:15px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--soft)}
+@media (max-width:560px){body{font-size:17px}h1,.hero h1{font-size:28px}nav a{margin-left:12px}}
