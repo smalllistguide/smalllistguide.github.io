@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>A checklist for moving an email list to a new platform | Small List Guide</title>
-<meta name="description" content="The order of operations for switching platforms without losing consent records or landing in spam.">
+<title>How to Move Your Email List: A Migration Checklist</title>
+<meta name="description" content="The order of operations for switching email platforms: export, re-check consent, warm up sending and redirect forms, without losing subscribers.">
 <meta name="author" content="Moghram Asiri">
 <meta name="msvalidate.01" content="749F8B7666D75898F9A1B8AB1E39EF57">
 <link rel="canonical" href="https://smalllistguide.com/move-email-list-checklist">
@@ -16,8 +16,8 @@
 <meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14171c" media="(prefers-color-scheme: dark)">
 <meta property="og:site_name" content="Small List Guide">
-<meta property="og:title" content="A checklist for moving an email list to a new platform">
-<meta property="og:description" content="The order of operations for switching platforms without losing consent records or landing in spam.">
+<meta property="og:title" content="How to Move Your Email List: A Migration Checklist">
+<meta property="og:description" content="The order of operations for switching email platforms: export, re-check consent, warm up sending and redirect forms, without losing subscribers.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://smalllistguide.com/move-email-list-checklist">
 <meta property="og:image" content="https://smalllistguide.com/og-move-email-list-checklist.png">
@@ -29,7 +29,7 @@
 <link rel="preload" href="/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/serif.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "A checklist for moving an email list to a new platform", "description": "The order of operations for switching platforms without losing consent records or landing in spam.", "datePublished": "2026-12-19", "dateModified": "2026-12-23", "author": {"@type": "Person", "name": "Moghram Asiri", "url": "https://smalllistguide.com/about", "sameAs": ["https://dev.to/moghramasiri", "https://www.linkedin.com/in/jobsearcher/"]}, "publisher": {"@type": "Organization", "name": "Small List Guide", "url": "https://smalllistguide.com", "logo": "https://smalllistguide.com/apple-touch-icon.png", "sameAs": ["https://dev.to/moghramasiri", "https://www.linkedin.com/in/jobsearcher/", "https://github.com/smalllistguide"]}, "mainEntityOfPage": "https://smalllistguide.com/move-email-list-checklist", "image": "https://smalllistguide.com/og-move-email-list-checklist.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://smalllistguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://smalllistguide.com/guides"}, {"@type": "ListItem", "position": 3, "name": "A checklist for moving an email list to a new platform", "item": "https://smalllistguide.com/move-email-list-checklist"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "A checklist for moving an email list to a new platform", "description": "The order of operations for switching email platforms: export, re-check consent, warm up sending and redirect forms, without losing subscribers.", "datePublished": "2026-12-19", "dateModified": "2026-12-23", "author": {"@type": "Person", "name": "Moghram Asiri", "url": "https://smalllistguide.com/about", "sameAs": ["https://dev.to/moghramasiri", "https://www.linkedin.com/in/jobsearcher/"]}, "publisher": {"@type": "Organization", "name": "Small List Guide", "url": "https://smalllistguide.com", "logo": "https://smalllistguide.com/apple-touch-icon.png", "sameAs": ["https://dev.to/moghramasiri", "https://www.linkedin.com/in/jobsearcher/", "https://github.com/smalllistguide"]}, "mainEntityOfPage": "https://smalllistguide.com/move-email-list-checklist", "image": "https://smalllistguide.com/og-move-email-list-checklist.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://smalllistguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://smalllistguide.com/guides"}, {"@type": "ListItem", "position": 3, "name": "A checklist for moving an email list to a new platform", "item": "https://smalllistguide.com/move-email-list-checklist"}]}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -49,7 +49,7 @@
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/guides">Guides</a><span>/</span>Migration</nav>
 <span class="tag">Migration</span>
 <h1>A checklist for moving an email list to a new platform</h1>
-<p class="lede">The order of operations for switching platforms without losing consent records or landing in spam.</p>
+<p class="lede">The order of operations for switching email platforms: export, re-check consent, warm up sending and redirect forms, without losing subscribers.</p>
 <div class="byline"><span class="avatar" aria-hidden="true">MA</span><div><strong>Moghram Asiri</strong><span>Updated 23 December 2026 &middot; 3 min read</span></div></div>
 <aside class="disclosure"><strong>Disclosure.</strong> This guide contains an affiliate link. If you sign up through it, the site may earn a commission at no extra cost to you. It does not change what the guide says. <a href="/disclosure">How this works</a></aside>
 <details class="toc-mobile"><summary>On this page</summary><ol><li><a href="#before-you-export-anything">Before you export anything</a></li><li><a href="#export-the-right-files">Export the right files</a></li><li><a href="#set-up-the-new-platform-before-you-import">Set up the new platform before you import</a></li><li><a href="#import-in-the-right-order">Import in the right order</a></li><li><a href="#rebuild-what-does-not-move">Rebuild what does not move</a></li><li><a href="#warm-up-the-first-sends">Warm up the first sends</a></li><li><a href="#where-to-look-if-you-are-still-choosing">Where to look if you are still choosing</a></li><li><a href="#the-short-version">The short version</a></li></ol></details>
@@ -99,7 +99,7 @@
 </ul>
 <p>Whichever you look at, confirm two things before you sign up: that you can export everything listed above, and that you can authenticate your own domain on the plan you intend to buy.</p>
 <h2 id="the-short-version">The short version</h2>
-<p>Write down what you have. Export subscribers, unsubscribes and bounces. Authenticate your domain. Import suppressions first. Rebuild automations from your notes. Start sending to your most engaged readers. Keep the old account until you are sure.</p></div>
+<p>Write down what you have. Export subscribers, unsubscribes and bounces. Authenticate your domain. Import suppressions first. Rebuild automations from your notes. Start sending to your most engaged readers. Keep the old account until you are sure.</p><div class="related-inline"><h2>Related guides</h2><ul><li><a href="/choose-email-platform">How to choose an email platform for a small newsletter</a></li><li><a href="/best-free-newsletter-platforms">Best free newsletter platforms in 2026: beehiiv vs Kit vs MailerLite</a></li><li><a href="/welcome-email-plan">Planning a three-email welcome sequence</a></li></ul></div></div>
 <div class="author-box"><span class="avatar lg" aria-hidden="true">MA</span><div><strong>Written by Moghram Asiri</strong>
 <p>I write practical, vendor-neutral guides for people who run small newsletters. Spotted something wrong or out of date? <a href="/contact">Tell me</a> and I'll fix it.</p></div></div>
 <section class="newsletter"><div><p class="eyebrow">Free weekly email</p><h2>Get the changes that matter, once a week</h2><p>Price changes, new free plans and plain-language guides for small newsletters. One short email, no spam, unsubscribe any time.</p></div><a class="btn primary" href="https://smalllistguide.beehiiv.com/subscribe" rel="noopener" target="_blank">Subscribe free</a></section>
@@ -108,7 +108,7 @@
 <a class="back" href="#main">Back to top &uarr;</a></div></aside>
 </div>
 <section class="related"><div class="container"><h2 class="section-title">Keep reading</h2>
-<div class="grid two"><a class="card" href="/best-free-newsletter-platforms"><span class="tag">Comparisons</span><h3>Best free newsletter platforms in 2026: beehiiv vs Kit vs MailerLite</h3><p>All three changed their plans in 2026. Current free-plan limits side by side, what paying costs, and how to pick by the limit you&#x27;ll hit first.</p><span class="card-meta">4 min read <span aria-hidden="true">&rarr;</span></span></a><a class="card" href="/choose-email-platform"><span class="tag">Choosing a platform</span><h3>How to choose an email platform for a small newsletter</h3><p>A one-hour method to pick a platform: price the second year, check the exit, and confirm you can send as yourself.</p><span class="card-meta">4 min read <span aria-hidden="true">&rarr;</span></span></a></div></div></section>
+<div class="grid three"><a class="card" href="/choose-email-platform"><span class="tag">Choosing a platform</span><h3>How to choose an email platform for a small newsletter</h3><p>A one-hour method to pick a platform: price the second year, check the exit, and confirm you can send as yourself.</p><span class="card-meta">4 min read <span aria-hidden="true">&rarr;</span></span></a><a class="card" href="/best-free-newsletter-platforms"><span class="tag">Comparisons</span><h3>Best free newsletter platforms in 2026: beehiiv vs Kit vs MailerLite</h3><p>All three changed their plans in 2026. Current free-plan limits side by side, what paying costs, and how to pick by the limit you&#x27;ll hit first.</p><span class="card-meta">4 min read <span aria-hidden="true">&rarr;</span></span></a><a class="card" href="/welcome-email-plan"><span class="tag">Automation</span><h3>Planning a three-email welcome sequence</h3><p>Three emails, three jobs: what each one is for, what to leave out, and how to judge it without vanity numbers.</p><span class="card-meta">3 min read <span aria-hidden="true">&rarr;</span></span></a></div></div></section>
 </main>
 <footer class="site-foot"><div class="container">
 <div class="foot-grid">
